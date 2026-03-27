@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #09090b;
+}
+
+/* Hide scrollbar but keep functionality */
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* Subtle custom scrollbar for content areas */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(124, 58, 237, 0.35);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(124, 58, 237, 0.6);
+}
+
+/* RTL support — logical property helpers */
+[dir="rtl"] .rotate-rtl {
+  transform: scaleX(-1);
+}
+
+/* Arabic font smoothing */
+[lang="ar"],
+[dir="rtl"] {
+  font-family: 'Cairo', 'Inter', sans-serif;
+  letter-spacing: 0;
+}
+
+/* Ensure inputs respect RTL direction */
+[dir="rtl"] input,
+[dir="rtl"] textarea {
+  text-align: right;
+}
+
+/* Dropdown end alignment in RTL */
+[dir="rtl"] .end-0 {
+  right: 0;
+  left: auto;
+}
+
